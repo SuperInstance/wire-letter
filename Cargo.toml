@@ -1,0 +1,21 @@
+[package]
+name = "wire-letter"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.77"
+license = "MIT OR Apache-2.0"
+description = "Name NMEA wire letters C, K, and N and refuse looking them up as coulomb, kelvin, or newton."
+readme = "README.md"
+repository = "https://github.com/SuperInstance/wire-letter"
+homepage = "https://github.com/SuperInstance/wire-letter"
+keywords = ["nmea", "units", "letter"]
+categories = ["science"]
+
+[lib]
+name = "wire_letter"
+path = "src/lib.rs"
+
+[dependencies]
+
+[lints.rust]
+unsafe_code = "forbid"
